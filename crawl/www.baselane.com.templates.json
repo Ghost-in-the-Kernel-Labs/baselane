@@ -1,0 +1,3554 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://www.baselane.com/",
+  "origin": "https://www.baselane.com",
+  "pagesRead": 94,
+  "menu": [
+    {
+      "to": "https://www.baselane.com/landlord-banking",
+      "href": "https://www.baselane.com/landlord-banking",
+      "text": "Banking",
+      "seenOn": "https://www.baselane.com/",
+      "template": "landlord-banking"
+    },
+    {
+      "to": "https://www.baselane.com/landlord-accounting",
+      "href": "https://www.baselane.com/landlord-accounting",
+      "text": "Bookkeeping",
+      "seenOn": "https://www.baselane.com/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.baselane.com/rent-collection",
+      "href": "https://www.baselane.com/rent-collection",
+      "text": "Rent Collection",
+      "seenOn": "https://www.baselane.com/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.baselane.com/tax-preparation",
+      "href": "https://www.baselane.com/tax-preparation",
+      "text": "Tax Preparation",
+      "seenOn": "https://www.baselane.com/",
+      "template": "tax-preparation"
+    },
+    {
+      "to": "https://www.baselane.com/multi-property-investors",
+      "href": "https://www.baselane.com/multi-property-investors",
+      "text": "Multi-Property Investors",
+      "seenOn": "https://www.baselane.com/",
+      "template": "multi-property-investors"
+    },
+    {
+      "to": "https://www.baselane.com/short-term-rentals",
+      "href": "https://www.baselane.com/short-term-rentals",
+      "spellings": [
+        "/short-term-rentals"
+      ],
+      "text": "Short-Term Rental Investors",
+      "seenOn": "https://www.baselane.com/",
+      "template": "short-term-rentals"
+    },
+    {
+      "to": "https://www.baselane.com/mid-term-rentals",
+      "href": "https://www.baselane.com/mid-term-rentals",
+      "text": "Mid-Term Rental Investors",
+      "seenOn": "https://www.baselane.com/",
+      "template": "item2"
+    },
+    {
+      "to": "https://www.baselane.com/long-term-rentals",
+      "href": "https://www.baselane.com/long-term-rentals",
+      "text": "Long-Term Rental Investors",
+      "seenOn": "https://www.baselane.com/",
+      "template": "item2"
+    },
+    {
+      "to": "https://www.baselane.com/property-management-vacation-rental-management",
+      "href": "https://www.baselane.com/property-management-vacation-rental-management",
+      "text": "Property Management Companies",
+      "hidden": true,
+      "region": "header",
+      "trigger": {
+        "href": "#",
+        "text": "Customers"
+      },
+      "seenOn": "https://www.baselane.com/",
+      "template": "property-management-vacation-rental"
+    },
+    {
+      "to": "https://www.baselane.com/resources",
+      "href": "https://www.baselane.com/resources",
+      "spellings": [
+        "/resources"
+      ],
+      "text": "Blog",
+      "seenOn": "https://www.baselane.com/",
+      "template": "resources"
+    },
+    {
+      "to": "https://www.baselane.com/webinars",
+      "href": "https://www.baselane.com/webinars",
+      "spellings": [
+        "/webinars"
+      ],
+      "text": "Webinars",
+      "seenOn": "https://www.baselane.com/",
+      "template": "webinars"
+    },
+    {
+      "to": "https://www.baselane.com/product-updates",
+      "href": "https://www.baselane.com/product-updates",
+      "text": "Product Updates",
+      "seenOn": "https://www.baselane.com/",
+      "template": "product-updates"
+    },
+    {
+      "to": "https://www.baselane.com/pricing",
+      "href": "https://www.baselane.com/pricing",
+      "text": "Pricing",
+      "region": "header",
+      "seenOn": "https://www.baselane.com/",
+      "template": "pricing"
+    },
+    {
+      "to": "https://www.baselane.com/demo",
+      "href": "https://www.baselane.com/demo",
+      "text": "Demo",
+      "region": "header",
+      "seenOn": "https://www.baselane.com/",
+      "template": "demo"
+    },
+    {
+      "to": "https://www.baselane.com/tenant-management/tenant-screening-service",
+      "href": "https://www.baselane.com/tenant-management/tenant-screening-service",
+      "text": "Tenant Screening",
+      "seenOn": "https://www.baselane.com/",
+      "template": "tenant-management-tenant-screening"
+    },
+    {
+      "to": "https://www.baselane.com/landlord-insurance",
+      "href": "https://www.baselane.com/landlord-insurance",
+      "text": "Landlord Insurance",
+      "seenOn": "https://www.baselane.com/",
+      "template": "landlord-insurance"
+    },
+    {
+      "to": "https://www.baselane.com/landlord-banking-apy",
+      "href": "https://www.baselane.com/landlord-banking-apy",
+      "text": "Savings Accounts",
+      "seenOn": "https://www.baselane.com/",
+      "template": "landlord-banking-apy"
+    },
+    {
+      "to": "https://www.baselane.com/rental-property-loans",
+      "href": "https://www.baselane.com/rental-property-loans",
+      "text": "Rental Property Loans",
+      "seenOn": "https://www.baselane.com/",
+      "template": "rental-property-loans"
+    },
+    {
+      "to": "https://www.baselane.com/security-deposit-account",
+      "href": "https://www.baselane.com/security-deposit-account",
+      "text": "Security Deposits",
+      "seenOn": "https://www.baselane.com/",
+      "template": "security-deposit-account-list"
+    },
+    {
+      "to": "https://www.baselane.com/our-customers",
+      "href": "https://www.baselane.com/our-customers",
+      "text": "Our Customers",
+      "seenOn": "https://www.baselane.com/",
+      "template": "our-customers"
+    },
+    {
+      "to": "https://www.baselane.com/renters",
+      "href": "https://www.baselane.com/renters",
+      "text": "Renters",
+      "seenOn": "https://www.baselane.com/",
+      "template": "renters"
+    },
+    {
+      "to": "https://www.baselane.com/how-much-should-i-charge-for-rent",
+      "href": "https://www.baselane.com/how-much-should-i-charge-for-rent",
+      "text": "Price Your Rentals",
+      "seenOn": "https://www.baselane.com/",
+      "template": "how-much-should-i"
+    },
+    {
+      "to": "https://www.baselane.com/lease-agreement",
+      "href": "https://www.baselane.com/lease-agreement",
+      "text": "Lease Agreements",
+      "seenOn": "https://www.baselane.com/",
+      "template": "lease-agreement"
+    },
+    {
+      "to": "https://www.baselane.com/category/real-estate-investing",
+      "href": "https://www.baselane.com/category/real-estate-investing",
+      "spellings": [
+        "/category/real-estate-investing"
+      ],
+      "text": "Investing Guides",
+      "seenOn": "https://www.baselane.com/",
+      "template": "category"
+    },
+    {
+      "to": "https://www.baselane.com/free-rental-forms-and-templates-for-landlords",
+      "href": "https://www.baselane.com/free-rental-forms-and-templates-for-landlords",
+      "text": "Rental Forms",
+      "seenOn": "https://www.baselane.com/",
+      "template": "free-rental-forms"
+    },
+    {
+      "to": "https://www.baselane.com/about",
+      "href": "https://www.baselane.com/about",
+      "text": "About Baselane",
+      "seenOn": "https://www.baselane.com/",
+      "template": "about"
+    },
+    {
+      "to": "https://www.baselane.com/legal-agreements",
+      "href": "https://www.baselane.com/legal-agreements",
+      "text": "Legal",
+      "seenOn": "https://www.baselane.com/",
+      "template": "legal-agreements"
+    },
+    {
+      "to": "https://www.baselane.com/security",
+      "href": "https://www.baselane.com/security",
+      "text": "Security",
+      "seenOn": "https://www.baselane.com/",
+      "template": "security"
+    },
+    {
+      "to": "https://www.baselane.com/partner-with-us",
+      "href": "https://www.baselane.com/partner-with-us",
+      "text": "Affiliate Program",
+      "seenOn": "https://www.baselane.com/",
+      "template": "partner-with-us"
+    },
+    {
+      "to": "https://www.baselane.com/landlord-referral",
+      "href": "https://www.baselane.com/landlord-referral",
+      "text": "Referral Program",
+      "seenOn": "https://www.baselane.com/",
+      "template": "landlord-referral"
+    },
+    {
+      "to": "https://www.baselane.com/in-the-news",
+      "href": "https://www.baselane.com/in-the-news",
+      "text": "News Coverage",
+      "seenOn": "https://www.baselane.com/",
+      "template": "in-the-news"
+    },
+    {
+      "to": "https://www.baselane.com/careers",
+      "href": "https://www.baselane.com/careers",
+      "text": "Careers",
+      "seenOn": "https://www.baselane.com/",
+      "template": "careers"
+    },
+    {
+      "to": "https://www.baselane.com/legal/general-agreements/privacy-policy",
+      "href": "https://www.baselane.com/legal/general-agreements/privacy-policy",
+      "spellings": [
+        "/legal/general-agreements/privacy-policy"
+      ],
+      "text": "Privacy Policy",
+      "seenOn": "https://www.baselane.com/",
+      "template": "legal-general-agreements-privacy"
+    },
+    {
+      "to": "https://www.baselane.com/legal/general-agreements/terms-of-use",
+      "href": "https://www.baselane.com/legal/general-agreements/terms-of-use",
+      "spellings": [
+        "/legal/general-agreements/terms-of-use"
+      ],
+      "text": "Terms of Use",
+      "seenOn": "https://www.baselane.com/",
+      "template": "legal-general-agreements-terms"
+    },
+    {
+      "to": "https://www.baselane.com/",
+      "href": "https://www.baselane.com",
+      "text": "Baselane",
+      "region": "header",
+      "seenOn": "https://www.baselane.com/careers",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://www.baselane.com/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Baselane: Landlord Software - Banking, Accounting & Rent Collection",
+      "sharedHeadings": [
+        "Real estate banking without the overhead",
+        "Finances managed. Mind free.",
+        "Banking made for multi-property finances",
+        "Books that balance themselves",
+        "Control where it counts",
+        "Featured in",
+        "Covered from every angle",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "careers",
+      "name": "CareersPage",
+      "urlPatterns": [
+        "/careers"
+      ],
+      "pages": [
+        "https://www.baselane.com/careers"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Careers | Baselane",
+      "sharedHeadings": [
+        "The future of real estate banking, today",
+        "Redefine how real estate investors bank",
+        "What is Baselane?",
+        "How does Baselane work?",
+        "Why choose Baselane?",
+        "Built differently from day one",
+        "Get it done",
+        "Extreme collaboration",
+        "Deliver WOW",
+        "Make it fun",
+        "Domain expert",
+        "Featured in",
+        "Let’s build the future ofreal estate banking together"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /about, shares 66% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "landlord-insurance",
+      "name": "LandlordInsurancePage",
+      "urlPatterns": [
+        "/landlord-insurance"
+      ],
+      "pages": [
+        "https://www.baselane.com/landlord-insurance"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Rental Property Insurance | Baselane",
+      "sharedHeadings": [
+        "Landlord Insurance that is right for you",
+        "Property address",
+        "Email",
+        "Phone Number",
+        "Rental property insurance landlords love and trust",
+        "Affordable rates",
+        "The right coverage",
+        "Simple and transparent",
+        "We make it easy to switch",
+        "How Baselane’s landlord insurance works",
+        "Save time",
+        "Save money",
+        "Gain peace of mind",
+        "A better option",
+        "Clear results",
+        "Ready for an instant quote?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "Property address"
+          ],
+          "region": "main",
+          "form": "Webinar Form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@id='property-address']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/landlord-insurance"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email",
+            "Email address"
+          ],
+          "region": "main",
+          "form": "Webinar Form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@id='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/landlord-insurance"
+        },
+        {
+          "kind": "phone field",
+          "words": [
+            "Phone Number",
+            "+1 (___) ___-____"
+          ],
+          "region": "main",
+          "form": "Webinar Form",
+          "required": true,
+          "filled": true,
+          "value": "+1 (___) ___-____",
+          "noValidate": true,
+          "xpath": "//input[@id='phone']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/landlord-insurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get an instant quote"
+          ],
+          "region": "main",
+          "form": "Webinar Form",
+          "noValidate": true,
+          "xpath": "//form[@id='wf-form-Webinar-Form']/input",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/landlord-insurance"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /landlord-banking-apy, shares 60% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "landlord-banking",
+      "name": "LandlordBankingPage",
+      "urlPatterns": [
+        "/landlord-banking"
+      ],
+      "pages": [
+        "https://www.baselane.com/landlord-banking"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Banking Accounts For Real Estate Investors | Baselane",
+      "sharedHeadings": [
+        "Banking made for multi-property finances",
+        "Give every dollar a clear sense of direction",
+        "Organize your finances by rental property or listing",
+        "Keep more of what you earn",
+        "Control where your cash flows",
+        "Balance your books while you bank",
+        "Financial clarity is a click away",
+        "Clear results",
+        "FAQs",
+        "What fees do Baselane banking accounts charge?",
+        "What features matter for landlord banking?",
+        "What banking setup works for growing portfolios?",
+        "What type of entities do you support?",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /airbnb-hosts, shares 61% of its layout and 13% of its headings)"
+      }
+    },
+    {
+      "id": "item",
+      "name": "ItemPage",
+      "urlPatterns": [
+        "/*"
+      ],
+      "pages": [
+        "https://www.baselane.com/landlord-accounting",
+        "https://www.baselane.com/rent-collection"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Clear results",
+        "FAQs",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "family-by-evidence",
+        "says": "its 2 pages read look alike (layout 84% the same, headings 15%), and every page says it is one kind (declared:product); joined by: the layouts agree, with some headings shared (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "tax-preparation",
+      "name": "TaxPreparationPage",
+      "urlPatterns": [
+        "/tax-preparation"
+      ],
+      "pages": [
+        "https://www.baselane.com/tax-preparation"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Tax Preparation Software for Real Estate Investors | Baselane",
+      "sharedHeadings": [
+        "Tax prep without the stress",
+        "Wrap up tax season in minutes",
+        "Create tax packages in one click",
+        "Export everything required for filing",
+        "Reconcile accounts while you bank",
+        "Clear results",
+        "FAQs",
+        "What features should rental property tax software have?",
+        "Can Baselane generate Schedule E reports?",
+        "Does Baselane help with tax deductions for rental properties?",
+        "Can Baselane handle multiple properties or LLCs?",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /landlord-accounting, shares 97% of its layout and 15% of its headings)"
+      }
+    },
+    {
+      "id": "multi-property-investors",
+      "name": "MultiPropertyInvestorsPage",
+      "urlPatterns": [
+        "/multi-property-investors"
+      ],
+      "pages": [
+        "https://www.baselane.com/multi-property-investors"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Banking & Bookkeeping for Multi-Property Investors | Baselane",
+      "sharedHeadings": [
+        "Financial clarity that scales with your rentals",
+        "Make multi-property finances a background task",
+        "Tools designed by investors, for investors",
+        "Reconcile every account automatically",
+        "Organize your finances by property or listing",
+        "Create tax packages in one click",
+        "Control where it counts",
+        "Support to help you grow",
+        "Find and fund high-return deals in 5 mins or less",
+        "Clear results",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /mid-term-rentals, /long-term-rentals, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "short-term-rentals",
+      "name": "ShortTermRentalsPage",
+      "urlPatterns": [
+        "/short-term-rentals"
+      ],
+      "pages": [
+        "https://www.baselane.com/short-term-rentals"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Banking & Bookkeeping for Short-Term Rental Investors | Baselane",
+      "sharedHeadings": [
+        "Bank on beingfully booked",
+        "Make short-term rental finances feel effortless",
+        "Balance your books while you bank",
+        "Get paid faster without fees",
+        "Delegate spend without losing control",
+        "Control where it counts",
+        "Support to help you scale",
+        "The new rules of winning on Airbnb",
+        "Clear results",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "resource",
+          "count": 2,
+          "example": {
+            "from": "https://www.baselane.com/short-term-rentals",
+            "to": "https://www.baselane.com/resources/common-airbnb-expenses",
+            "href": "https://www.baselane.com/resources/common-airbnb-expenses",
+            "text": "CHECKLIST Common Airbnb expenses and checklist.",
+            "newTab": true
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /airbnb-hosts, shares 63% of its layout and 25% of its headings)"
+      }
+    },
+    {
+      "id": "resource",
+      "name": "ResourcePage",
+      "urlPatterns": [
+        "/resources/*"
+      ],
+      "pages": [
+        "https://www.baselane.com/resources/str-idle-cash-strategies",
+        "https://www.baselane.com/resources/banks-landlords-tennessee",
+        "https://www.baselane.com/resources/common-airbnb-expenses",
+        "https://www.baselane.com/resources/tax-preparation-software-rental-property",
+        "https://www.baselane.com/resources/how-to-quickly-find-tenants-for-your-rental-property",
+        "https://www.baselane.com/resources/operating-accounts-property-management-companies",
+        "https://www.baselane.com/resources/landlords-ultimate-guide-to-taxes-how-to-deduct-taxes",
+        "https://www.baselane.com/resources/best-banks-for-profit-first-real-estate-investors",
+        "https://www.baselane.com/resources/high-yield-savings-accounts-rental-property-owners",
+        "https://www.baselane.com/resources/banks-built-in-bookkeeping-property-managers",
+        "https://www.baselane.com/resources/rental-property-bookkeeping-accounting-statistics",
+        "https://www.baselane.com/resources/setting-up-bank-account-for-sole-proprietorship",
+        "https://www.baselane.com/resources/rental-property-roi-statistics",
+        "https://www.baselane.com/resources/real-estate-income-statement",
+        "https://www.baselane.com/resources/sofi-bank-alternatives",
+        "https://www.baselane.com/resources/how-to-open-sub-bank-account",
+        "https://www.baselane.com/resources/separate-bank-account-for-llcs",
+        "https://www.baselane.com/resources/landlord-studio-reviews",
+        "https://www.baselane.com/resources/tax-guide-for-buying-selling-real-estate-in-2022",
+        "https://www.baselane.com/resources/1031-exchange-rules-real-estate-investors",
+        "https://www.baselane.com/resources/banks-landlords-ohio",
+        "https://www.baselane.com/resources/cost-segregation-bonus-depreciation",
+        "https://www.baselane.com/resources/security-deposit-for-rent-payments",
+        "https://www.baselane.com/resources/what-is-ach-direct-deposit-landlord-guide",
+        "https://www.baselane.com/resources/property-management-industry-statistics",
+        "https://www.baselane.com/resources/chart-of-accounts-real-estate",
+        "https://www.baselane.com/resources/business-bank-accounts-property-managers",
+        "https://www.baselane.com/resources/best-online-hoa-bank-account",
+        "https://www.baselane.com/resources/return-on-investment-rental-property"
+      ],
+      "repeated": true,
+      "knownUrls": 287,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Own your time,not just your properties",
+        "Get started with Baselane",
+        "Related articles",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "resource",
+          "count": 30,
+          "example": {
+            "from": "https://www.baselane.com/resources/tax-preparation-software-rental-property",
+            "to": "https://www.baselane.com/resources/landlords-ultimate-guide-to-taxes-how-to-deduct-taxes",
+            "href": "https://www.baselane.com/resources/landlords-ultimate-guide-to-taxes-how-to-deduct-taxes",
+            "text": "landlord tax deduction",
+            "newTab": true
+          }
+        },
+        {
+          "template": "author",
+          "count": 29,
+          "example": {
+            "from": "https://www.baselane.com/resources/str-idle-cash-strategies",
+            "to": "https://www.baselane.com/author/candice-reevees",
+            "href": "/author/candice-reevees",
+            "text": "Candice Reeves"
+          }
+        },
+        {
+          "template": "legal-banking-agreements",
+          "count": 3,
+          "example": {
+            "from": "https://www.baselane.com/resources/operating-accounts-property-management-companies",
+            "to": "https://www.baselane.com/legal/banking-agreements/baselane-business-deposit-account-agreement",
+            "href": "https://www.baselane.com/legal/banking-agreements/baselane-business-deposit-account-agreement",
+            "text": "Thread Bank deposit agreement",
+            "newTab": true
+          }
+        },
+        {
+          "template": "category",
+          "count": 2,
+          "example": {
+            "from": "https://www.baselane.com/resources/landlords-ultimate-guide-to-taxes-how-to-deduct-taxes",
+            "to": "https://www.baselane.com/category/taxes",
+            "href": "/category/taxes",
+            "text": "View all"
+          }
+        },
+        {
+          "template": "security-deposit-account",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/resources/security-deposit-for-rent-payments",
+            "to": "https://www.baselane.com/security-deposit-account/california",
+            "href": "https://www.baselane.com/security-deposit-account/california",
+            "text": "California"
+          }
+        },
+        {
+          "template": "rental-form",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/resources/cost-segregation-bonus-depreciation",
+            "to": "https://www.baselane.com/rental-form/templates-and-other-resources",
+            "href": "https://www.baselane.com/rental-form/templates-and-other-resources",
+            "text": "REPS time tracking sheet",
+            "newTab": true
+          }
+        },
+        {
+          "template": "airbnb-hosts",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/resources/common-airbnb-expenses",
+            "to": "https://www.baselane.com/airbnb-hosts/",
+            "href": "https://www.baselane.com/airbnb-hosts/",
+            "text": "Create a Baselane account",
+            "newTab": true
+          }
+        },
+        {
+          "template": "rental-property-roi-calculator",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/resources/return-on-investment-rental-property",
+            "to": "https://www.baselane.com/rental-property-roi-calculator",
+            "href": "https://www.baselane.com/rental-property-roi-calculator",
+            "text": "rental property ROI calculator"
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 29 pages read look alike (layout 90% the same, headings 11%) and share the address pattern /resources/*; joined by: a listing: nearly the same layout, in one folder pattern (393 comparisons); the layouts agree, with some headings shared (5 comparisons); 8 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 393
+          },
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 5
+          }
+        ],
+        "apart": 8
+      }
+    },
+    {
+      "id": "item2",
+      "name": "Item2Page",
+      "urlPatterns": [
+        "/*"
+      ],
+      "pages": [
+        "https://www.baselane.com/mid-term-rentals",
+        "https://www.baselane.com/long-term-rentals"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Control where it counts",
+        "Support to help you grow",
+        "Clear results",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "family-by-evidence",
+        "says": "its 2 pages read look alike (layout 83% the same, headings 22%), and every address ends in one shared word (-rentals); joined by: the layouts agree, with some headings shared (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "category",
+      "name": "CategoryPage",
+      "urlPatterns": [
+        "/category/*"
+      ],
+      "pages": [
+        "https://www.baselane.com/category/real-estate-investing",
+        "https://www.baselane.com/category/taxes",
+        "https://www.baselane.com/category/insurance"
+      ],
+      "repeated": true,
+      "knownUrls": 11,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "resource",
+          "count": 6,
+          "example": {
+            "from": "https://www.baselane.com/category/real-estate-investing",
+            "to": "https://www.baselane.com/resources/banks-landlords-ohio",
+            "href": "/resources/banks-landlords-ohio",
+            "text": "Real Estate Banking October 23, 2026 Best banks for landlords in Ohio (2026)"
+          }
+        },
+        {
+          "template": "category",
+          "count": 4,
+          "example": {
+            "from": "https://www.baselane.com/category/real-estate-investing",
+            "to": "https://www.baselane.com/category/insurance",
+            "href": "/category/insurance",
+            "text": "Insurance",
+            "hidden": true
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "search field",
+          "words": [
+            "Search…",
+            "query"
+          ],
+          "region": "main",
+          "form": "search",
+          "required": true,
+          "xpath": "//input[@id='search']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.baselane.com/category/real-estate-investing"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 3 pages read look alike (layout 92% the same, headings 3%) and share the address pattern /category/*; joined by: a listing: nearly the same layout, in one folder pattern (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "property-management-vacation-rental",
+      "name": "PropertyManagementVacationRentalPage",
+      "urlPatterns": [
+        "/property-management-vacation-rental-management"
+      ],
+      "pages": [
+        "https://www.baselane.com/property-management-vacation-rental-management"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Banking for Property Management Company | Baselane",
+      "sharedHeadings": [
+        "Purpose-built banking for property managers",
+        "Manage more doors with less overhead",
+        "Real estate banking property managers rely on",
+        "Clearly separate funds",
+        "Pay owners and vendors faster",
+        "Earn more on reserves",
+        "Control where it counts",
+        "Support to help you grow",
+        "Property management business banking guide",
+        "See every door, control every dollar"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "resource",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/property-management-vacation-rental-management",
+            "to": "https://www.baselane.com/resources/business-bank-accounts-property-managers",
+            "href": "https://www.baselane.com/resources/business-bank-accounts-property-managers",
+            "text": "Read now →"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /long-term-rentals, shares 69% of its layout and 11% of its headings)"
+      }
+    },
+    {
+      "id": "resources",
+      "name": "ResourcesPage",
+      "urlPatterns": [
+        "/resources"
+      ],
+      "pages": [
+        "https://www.baselane.com/resources"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Blog for Landlords and Real Estate Investors | Baselane",
+      "sharedHeadings": [
+        "Featured articles",
+        "U.S. rental market trends & conditions 2027",
+        "Rental market trends",
+        "Real estate banking",
+        "Latest articles",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "resource",
+          "count": 3,
+          "example": {
+            "from": "https://www.baselane.com/resources",
+            "to": "https://www.baselane.com/resources/sofi-bank-alternatives",
+            "href": "/resources/sofi-bank-alternatives",
+            "text": "Real Estate Banking October 30, 2026 7 SoFi Bank alternatives for landlords and…",
+            "carousel": true,
+            "carouselAt": 1
+          }
+        },
+        {
+          "template": "category",
+          "count": 2,
+          "example": {
+            "from": "https://www.baselane.com/resources",
+            "to": "https://www.baselane.com/category/insurance",
+            "href": "/category/insurance",
+            "text": "Insurance"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "search field",
+          "words": [
+            "Search…",
+            "query"
+          ],
+          "region": "main",
+          "form": "search",
+          "required": true,
+          "xpath": "//input[@id='search']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/resources"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /webinars, shares 81% of its layout and 4% of its headings)"
+      }
+    },
+    {
+      "id": "webinars",
+      "name": "WebinarsPage",
+      "urlPatterns": [
+        "/webinars"
+      ],
+      "pages": [
+        "https://www.baselane.com/webinars"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Webinars for Landlords and Real Estate | Baselane",
+      "sharedHeadings": [
+        "Featured masterclasses",
+        "New Customer Onboarding Training",
+        "Latest masterclasses",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "webinar",
+          "count": 4,
+          "example": {
+            "from": "https://www.baselane.com/webinars",
+            "to": "https://www.baselane.com/webinar/tax-preparation",
+            "href": "/webinar/tax-preparation",
+            "text": "Tax Preparation"
+          }
+        },
+        {
+          "template": "main-website",
+          "count": 3,
+          "example": {
+            "from": "https://www.baselane.com/webinars",
+            "to": "https://www.baselane.com/webinars/anderson-tax-webinar",
+            "href": "/webinars/anderson-tax-webinar",
+            "text": "Eliot Thomas Tax Attorney, Anderson Advisors Real estate tax strategies to win …",
+            "carousel": true,
+            "carouselAt": 0
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /resources, shares 81% of its layout and 4% of its headings)"
+      }
+    },
+    {
+      "id": "main-website",
+      "name": "MainWebsitePage",
+      "urlPatterns": [
+        "/webinars/*"
+      ],
+      "pages": [
+        "https://www.baselane.com/webinars/zachary-kepes-1m-dollar-self-management-masterclass",
+        "https://www.baselane.com/webinars/ets-making-every-dollar-count",
+        "https://www.baselane.com/webinars/anderson-tax-webinar"
+      ],
+      "repeated": true,
+      "knownUrls": 9,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "First Name",
+        "Last Name",
+        "Email",
+        "Phone Number",
+        "How many rental units do you own/manage today?",
+        "How much rent do you typically collect each month?",
+        "What you'll walk away with"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "First Name"
+          ],
+          "region": "main",
+          "form": "Webinar Form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@id='first-name']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.baselane.com/webinars/zachary-kepes-1m-dollar-self-management-masterclass"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Last Name"
+          ],
+          "region": "main",
+          "form": "Webinar Form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@id='last-name']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.baselane.com/webinars/zachary-kepes-1m-dollar-self-management-masterclass"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email",
+            "Email address",
+            "e-Mail"
+          ],
+          "region": "main",
+          "form": "Webinar Form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@id='email']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.baselane.com/webinars/zachary-kepes-1m-dollar-self-management-masterclass"
+        },
+        {
+          "kind": "tel field",
+          "words": [
+            "Phone Number",
+            "+1 (___) ___-____"
+          ],
+          "region": "main",
+          "form": "Webinar Form",
+          "required": true,
+          "filled": true,
+          "value": "+1 (___) ___-____",
+          "noValidate": true,
+          "xpath": "//input[@id='phone']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.baselane.com/webinars/zachary-kepes-1m-dollar-self-management-masterclass"
+        },
+        {
+          "kind": "dropdown",
+          "words": [
+            "How many rental units do you own/manage today?"
+          ],
+          "region": "main",
+          "form": "Webinar Form",
+          "required": true,
+          "options": [
+            "0",
+            "1-3",
+            "4-10",
+            "11+"
+          ],
+          "noValidate": true,
+          "xpath": "//select[@id='rental-units']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.baselane.com/webinars/zachary-kepes-1m-dollar-self-management-masterclass"
+        },
+        {
+          "kind": "dropdown",
+          "words": [
+            "How much rent do you typically collect each month?"
+          ],
+          "region": "main",
+          "form": "Webinar Form",
+          "required": true,
+          "options": [
+            "Less than $7,500",
+            "$7,500 - $15,000",
+            "Over $15,000"
+          ],
+          "noValidate": true,
+          "xpath": "//select[@id='monthly-rent']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.baselane.com/webinars/zachary-kepes-1m-dollar-self-management-masterclass"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Watch now"
+          ],
+          "region": "main",
+          "form": "Webinar Form",
+          "noValidate": true,
+          "xpath": "//form[@id='Webinar-Form']/input",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://www.baselane.com/webinars/zachary-kepes-1m-dollar-self-management-masterclass"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 3 pages read look alike (layout 96% the same, headings 57%) and share the address pattern /webinars/*; joined by: the headings agree, with some layout shared (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "webinar",
+      "name": "WebinarPage",
+      "urlPatterns": [
+        "/webinar/*"
+      ],
+      "pages": [
+        "https://www.baselane.com/webinar/real-estate-investing",
+        "https://www.baselane.com/webinar/rental-payments",
+        "https://www.baselane.com/webinar/tax-preparation",
+        "https://www.baselane.com/webinar/bookkeeping"
+      ],
+      "repeated": true,
+      "knownUrls": 4,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Own your time, not just your properties"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "webinar",
+          "count": 12,
+          "example": {
+            "from": "https://www.baselane.com/webinar/real-estate-investing",
+            "to": "https://www.baselane.com/webinar/tax-preparation",
+            "href": "/webinar/tax-preparation",
+            "text": "Tax Preparation"
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 4 pages read look alike (layout 92% the same, headings 20%) and share the address pattern /webinar/*; joined by: the layouts agree, with some headings shared (2 comparisons); a listing: nearly the same layout, in one folder pattern (2 comparisons); the headings agree, with some layout shared (1 comparison); 1 comparison held by no rule",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 2
+          },
+          {
+            "rule": "listing-folder",
+            "pairs": 2
+          },
+          {
+            "rule": "headings-agree",
+            "pairs": 1
+          }
+        ],
+        "apart": 1
+      }
+    },
+    {
+      "id": "product-updates",
+      "name": "ProductUpdatesPage",
+      "urlPatterns": [
+        "/product-updates"
+      ],
+      "pages": [
+        "https://www.baselane.com/product-updates"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Product Updates | Baselane",
+      "sharedHeadings": [
+        "Product updates",
+        "Join thousands of real estate investors on Baselane",
+        "Summer 2026 Updates: A new look, same day ACH payments, and improved mobile app",
+        "A Fresher Look and Cleaner Navigation",
+        "Same Day ACH Payments",
+        "Mobile App Improvements",
+        "Custom Categories",
+        "Check Deposit Upgrades",
+        "Bulk Actions for Transactions",
+        "Other Improvements",
+        "Spring 2026 Updates: Entity-Level Bookkeeping, an improved Mobile App, and more",
+        "Entity-Level Bookkeeping",
+        "The Baselane Mobile App gets more capable",
+        "Scheduled and Recurring Payments",
+        "Auto-Receipt Matching",
+        "Set Up Rent Collection Without a Desktop",
+        "Stay on Top of Critical Events with Push Notifications",
+        "Additional Improvements",
+        "Balance Sheets and Cost Segregation",
+        "The Baselane Mobile App",
+        "Partnership with Furnished Finder",
+        "Fall 2025 Updates: Dedicated Tax Center and Another Powerful Partnership",
+        "Tax Center",
+        "Anderson Business Advisors x Baselane Partnership",
+        "Summer 2025 Updates: Smarter Automation, Partnerships, & Reporting Upgrades",
+        "Baselane Smart",
+        "Auto-Tag Assistant",
+        "Advanced Tagging Rules",
+        "Auto-Receipt Match",
+        "Minimum Balance Transfers",
+        "2-Day Rent",
+        "Shared Access",
+        "BiggerPockets Pro x Baselane Partnership",
+        "Rent Roll, Tenant Ledger & Reporting Hub",
+        "Rent Roll",
+        "Tenant Ledger",
+        "All-New Reporting Hub",
+        "Virtual Cards are here, and they're kind of a big deal!",
+        "What's so special about our Virtual Cards?",
+        "Automate Expense Categorization",
+        "Create Up to 10 Virtual Cards per Banking Account",
+        "Control Your Spend",
+        "Instant Activation",
+        "Unlimited 1% cash back3",
+        "Better Security",
+        "Add to Apple Pay and Google Pay",
+        "How Virtual Cards Work",
+        "Start using Virtual Cards in a few simple steps",
+        "New features to simplify and improve your rent collection",
+        "Edit Active Rent Collection",
+        "Improved Rent Collection Summary",
+        "Faster & Streamlined Tenant Activation",
+        "Monthly User Digest Email",
+        "We’re rolling out more new features to deliver a better experience for you.",
+        "Improved Rent Collection",
+        "Tax Package",
+        "Improved Tenant Onboarding",
+        "Referral Program",
+        "4 new features to supercharge your bookkeeping and cash flow analytics",
+        "More powerful Cash flow analytics",
+        "Enhanced transaction filter to make bookkeeping a breeze",
+        "Ability to manually mark rent invoices as paid",
+        "Simplified individual (sole proprietor) banking account opening",
+        "New onboarding experience & streamlined rent collection setup\u200b",
+        "Getting Started Page",
+        "Streamlined Rent Collection Set Up",
+        "New Business Profiles",
+        "Micro-deposit bank account authorization for Tenants",
+        "Managing your External Bank Accounts just got a lot easier",
+        "Introducing new features to supercharge your rental property finances.",
+        "Mobile Check Deposit",
+        "Send ACH Transfers to 3rd Party Recipients",
+        "Add a Bank Account to Collect Rent Using Routing and Account Numbers",
+        "Timeline for Rent Payments",
+        "Review Invoices During Rent Collection Set Up",
+        "Download your Tax Package with a click",
+        "A New Referral Program",
+        "120+ New Sub-categories",
+        "Higher Deposit Limits for Banking",
+        "Create & E-Sign Lease Agreements",
+        "Painless Rental Loans",
+        "Rent Payment Processing Improvements",
+        "Improved connectivity for External Accounts",
+        "Banking Refresh",
+        "Upload Reciepts & Attachments for Transactions",
+        "Add a One-Time Invoice to an Existing Rent Collection",
+        "Upgrades to Your Baselane Banking Account",
+        "Checking Accounts",
+        "Savings Accounts",
+        "Compliant Accounts for Security Deposits",
+        "FDIC-insured",
+        "What Happens With my Existing Accounts?",
+        "How Do I Use Savings Accounts?",
+        "Pay Bills Easier with our New Transfers and Payments Center",
+        "👋 Ready to say goodbye to risky tenants?",
+        "Avoid Costly Mistakes:",
+        "Get the Full Picture:",
+        "Simple & Seamless:",
+        "Introducing Automated Transfers Between Accounts",
+        "Brand-New Dashboard",
+        "Multiple Leases per Unit",
+        "New Partners",
+        "Come Say Hi at BPCON 2024!",
+        "How late fees work",
+        "How enhanced late fees help you",
+        "📥 Effortless Bookkeeping Migration with CSV Import",
+        "🚀 QuickPay Is Here: Get Your Rent in 2 Days!",
+        "Rent Reporting",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "legal-referral-program-baselane",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/product-updates",
+            "to": "https://www.baselane.com/baselane-rent-collection-referral-program-terms-conditions",
+            "href": "https://www.baselane.com/baselane-rent-collection-referral-program-terms-conditions",
+            "text": "Terms apply"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /resources/how-to-quickly-find-tenants-for-your-rental-property, shares 39% of its layout and 2% of its headings)"
+      }
+    },
+    {
+      "id": "pricing",
+      "name": "PricingPage",
+      "urlPatterns": [
+        "/pricing"
+      ],
+      "pages": [
+        "https://www.baselane.com/pricing"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Pricing | Baselane",
+      "sharedHeadings": [
+        "Smarter finances for a clearer mind",
+        "Compare features",
+        "Unlimited property-specific accounts",
+        "Up to 3.14% APY²",
+        "FDIC insurance up to $3M¹",
+        "Physical and virtual Visa® debit cards",
+        "Custom spend limits and card locks",
+        "QuickBooks and Xero sync",
+        "Fee-free cash deposits and withdrawals",
+        "Scheduled payments and transfers",
+        "Vendor and payee management",
+        "Automated rental payments",
+        "Tenant portal and auto-pay",
+        "Split rent payments",
+        "2-day rent deposits",
+        "Auto-transfers rules",
+        "Simple, transparent fees",
+        "Clear results",
+        "FAQs",
+        "Is Baselane free?",
+        "How is Baselane Smart different from Baselane Core?",
+        "Does Baselane charge fees for checkbooks or wire transfers?",
+        "Who pays ACH or card processing fees—the landlord or tenant?",
+        "Are there penalties for returned payments or inactive accounts?",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /landlord-banking, shares 50% of its layout and 8% of its headings)"
+      }
+    },
+    {
+      "id": "demo",
+      "name": "DemoPage",
+      "urlPatterns": [
+        "/demo"
+      ],
+      "pages": [
+        "https://www.baselane.com/demo"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Product Demo | Baselane",
+      "sharedHeadings": [
+        "See howBaselane works",
+        "Financial clarity is a click away",
+        "Sales",
+        "Demo",
+        "Own 10+ properties?",
+        "Product",
+        "Webinar",
+        "Get a closer look",
+        "“Game changing.”"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /tax-preparation, shares 56% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "legal-general-agreements-privacy",
+      "name": "LegalGeneralAgreementsPrivacyPage",
+      "urlPatterns": [
+        "/legal/general-agreements/privacy-policy"
+      ],
+      "pages": [
+        "https://www.baselane.com/legal/general-agreements/privacy-policy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy Policy | Baselane",
+      "sharedHeadings": [
+        "Privacy policy",
+        "Table of Contents",
+        "Personal Information We Collect",
+        "How We Use Your Personal Information",
+        "How We Share your Personal Information",
+        "Your Choices",
+        "Other sites, mobile applications and services",
+        "Data Retention",
+        "Security practices",
+        "International data transfers",
+        "Changes to this Privacy Policy",
+        "How to Contact Us",
+        "Your California Privacy Rights",
+        "SUPPLEMENTAL NOTICE FOR NEVADA RESIDENTS",
+        "CONTACT US"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /legal/general-agreements/payment-policy, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "landlord-banking-apy",
+      "name": "LandlordBankingApyPage",
+      "urlPatterns": [
+        "/landlord-banking-apy"
+      ],
+      "pages": [
+        "https://www.baselane.com/landlord-banking-apy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "High-Yield Landlord Savings Account 2026 | Baselane",
+      "sharedHeadings": [
+        "Take your savings to the next level",
+        "How it works",
+        "Open a Baselane savings account",
+        "Earn more with higher balances",
+        "Boost your APY when you collect rent",
+        "Unlock higher returns on your savings",
+        "No monthly account fees or minimum balances",
+        "Simple, transparent fees",
+        "Covered fromevery angle",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /rental-form/legal-notices, shares 57% of its layout and 5% of its headings)"
+      }
+    },
+    {
+      "id": "rental-property-loans",
+      "name": "RentalPropertyLoansPage",
+      "urlPatterns": [
+        "/rental-property-loans"
+      ],
+      "pages": [
+        "https://www.baselane.com/rental-property-loans"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Rental Property Loans and Financing | Baselane",
+      "sharedHeadings": [
+        "Easy funding for all of your rental properties",
+        "Full suite of loan products",
+        "Rentals",
+        "Airbnb loan/ STR rentals",
+        "BRRRR",
+        "New construction",
+        "Fix and flips",
+        "FHA",
+        "HELOC",
+        "States our partners lend in",
+        "Rental loan types",
+        "Conventional loan",
+        "Asset-backed loans (DSCR)",
+        "Hard money loans",
+        "HELOC for landlords",
+        "Real estate loans to grow your business",
+        "Our core values",
+        "All the rental loan types that we offer",
+        "Conventional rental property loan types and terms",
+        "Benefits of a conventional loan",
+        "Tailored solutions for every real estate strategy",
+        "For newer investors",
+        "For seasoned professionals",
+        "Conventional loan vs DSCRloan and HELOC",
+        "Make a winning offer with pre-approval up to $3M",
+        "FAQs",
+        "Can I use a HELOC to buy or renovate a rental property?",
+        "What is a Home Equity Line of Credit (HELOC)?",
+        "How do HELOC loans work?",
+        "What are the eligibility requirements for a HELOC loan from Baselane?",
+        "How much can I borrow with a HELOC loan?",
+        "How can I access the money in my HELOC from Baselane?",
+        "Does Baselane require an appraisal for a HELOC loan?",
+        "Can I refinance a HELOC loan?",
+        "How do I repay my HELOC loan?",
+        "What's the difference between a home equity and a HELOC loan?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "rental-property-loans-quiz",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/rental-property-loans",
+            "to": "https://www.baselane.com/rental-property-loans-quiz",
+            "href": "https://www.baselane.com/rental-property-loans-quiz",
+            "text": "Get approved"
+          }
+        },
+        {
+          "template": "rental-property-loans-heloc",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/rental-property-loans",
+            "to": "https://www.baselane.com/rental-property-loans/heloc-investment-property",
+            "href": "https://www.baselane.com/rental-property-loans/heloc-investment-property",
+            "text": "HELOC"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "tab",
+          "words": [
+            "Conventional loan"
+          ],
+          "region": "main",
+          "xpath": "//a[@id='tab-conventional-loan']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/rental-property-loans"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Asset-backed loans (DSCR)"
+          ],
+          "region": "main",
+          "xpath": "//a[@id='tab-asset-backed-loans']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/rental-property-loans"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Hard money loans"
+          ],
+          "region": "main",
+          "xpath": "//a[@id='tab-hard-money-loans']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/rental-property-loans"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "HELOC"
+          ],
+          "region": "main",
+          "xpath": "//a[@id='tab-heloc']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/rental-property-loans"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /security-deposit-account, shares 52% of its layout and 1% of its headings)"
+      }
+    },
+    {
+      "id": "security-deposit-account-list",
+      "name": "SecurityDepositAccountListPage",
+      "urlPatterns": [
+        "/security-deposit-account"
+      ],
+      "pages": [
+        "https://www.baselane.com/security-deposit-account"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Security Deposit Account for Landlords | Baselane",
+      "sharedHeadings": [
+        "Security deposit account for landlords",
+        "Security deposit account benefits",
+        "Benefits for propertyowners",
+        "Repair and maintenance",
+        "Fund separation",
+        "Streamlined returns",
+        "Benefits for tenants",
+        "Fair protection",
+        "Transparency on deductions",
+        "Savings potential",
+        "Go beyond standard security deposit accounts",
+        "Security deposit accounts",
+        "Unlimited accounts for all entities",
+        "Free online payments",
+        "Automated bookkeeping",
+        "Essentials for every door",
+        "Tax preparation",
+        "Free tenant screening",
+        "Property-specific accounts",
+        "Get started inminutes",
+        "State security deposit requirements",
+        "Additional resources",
+        "How to collect security deposits",
+        "FAQs",
+        "How do I open a Baselane account to hold a security deposit?",
+        "Can I open multiple tenant security deposit bank accounts?",
+        "Does Baselane offer interest-bearing security deposit accounts?",
+        "Does Baselane support cashless or digital security deposits?",
+        "Can tenants pay the security deposit directly into the Baselane account?",
+        "Can tenants view their security deposit information in Baselane?",
+        "What can a security deposit be used for?",
+        "How can I return the security deposit at the end of the lease?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "security-deposit-account",
+          "count": 5,
+          "example": {
+            "from": "https://www.baselane.com/security-deposit-account",
+            "to": "https://www.baselane.com/security-deposit-account/california",
+            "href": "/security-deposit-account/california",
+            "text": "California"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /security-deposit-account/mississippi, shares 77% of its layout and 31% of its headings)"
+      }
+    },
+    {
+      "id": "security-deposit-account",
+      "name": "SecurityDepositAccountPage",
+      "urlPatterns": [
+        "/security-deposit-account/*"
+      ],
+      "pages": [
+        "https://www.baselane.com/security-deposit-account/wyoming",
+        "https://www.baselane.com/security-deposit-account/mississippi",
+        "https://www.baselane.com/security-deposit-account/idaho",
+        "https://www.baselane.com/security-deposit-account/oregon",
+        "https://www.baselane.com/security-deposit-account/california"
+      ],
+      "repeated": true,
+      "knownUrls": 50,
+      "titlePattern": "{name} Landlord Security Deposit Account | Baselane",
+      "sharedHeadings": [
+        "Email",
+        "Benefits for propertyowners",
+        "Repair and maintenance",
+        "Fund separation",
+        "Streamlined returns",
+        "Benefits for tenants",
+        "Fair protection",
+        "Transparency on deductions",
+        "Savings potential",
+        "Get started inminutes",
+        "Go beyond standard security deposit accounts",
+        "Unlimited accounts for all entities",
+        "Free online payments",
+        "Automated bookkeeping",
+        "Essentials for every door",
+        "Tax preparation",
+        "Free tenant screening",
+        "Property-specific accounts",
+        "State security deposit requirements",
+        "Additional resources",
+        "How to collect security deposits",
+        "FAQs"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "security-deposit-account",
+          "count": 20,
+          "example": {
+            "from": "https://www.baselane.com/security-deposit-account/wyoming",
+            "to": "https://www.baselane.com/security-deposit-account/california",
+            "href": "/security-deposit-account/california",
+            "text": "California"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Email",
+            "Email address"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "xpath": "//input[@id='email-form__input-v2']",
+          "stability": "Strong",
+          "pages": 5,
+          "seenOn": "https://www.baselane.com/security-deposit-account/wyoming"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get started"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "xpath": "//button[normalize-space()='Get started']",
+          "stability": "OK",
+          "pages": 5,
+          "seenOn": "https://www.baselane.com/security-deposit-account/wyoming"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 5 pages read look alike (layout 99% the same, headings 100%) and share the address pattern /security-deposit-account/*; joined by: the headings agree, with some layout shared (10 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "our-customers",
+      "name": "OurCustomersPage",
+      "urlPatterns": [
+        "/our-customers"
+      ],
+      "pages": [
+        "https://www.baselane.com/our-customers"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Our Landlord and Real Estate Customers | Baselane",
+      "sharedHeadings": [
+        "Banking investorscan build on",
+        "Real investor impact, every day",
+        "Results worth reviewing",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /short-term-rentals, shares 52% of its layout and 8% of its headings)"
+      }
+    },
+    {
+      "id": "renters",
+      "name": "RentersPage",
+      "urlPatterns": [
+        "/renters"
+      ],
+      "pages": [
+        "https://www.baselane.com/renters"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Pay Rent Online - Tenant Payment Software | Baselane",
+      "sharedHeadings": [
+        "Rent without the extra work",
+        "Built for better rent days",
+        "Pay and track rent online",
+        "Always pay on time",
+        "Split your payments",
+        "Renting, covered",
+        "Payment history",
+        "Credit reporting",
+        "Renters insurance",
+        "Pay rent online in minutes",
+        "Create account",
+        "Review lease",
+        "Add payment",
+        "Set up auto-pay",
+        "The last rent app you'll need"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /our-customers, shares 53% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "how-much-should-i",
+      "name": "HowMuchShouldIPage",
+      "urlPatterns": [
+        "/how-much-should-i-charge-for-rent"
+      ],
+      "pages": [
+        "https://www.baselane.com/how-much-should-i-charge-for-rent"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "How Much Should I Charge for Rent Calculator | Baselane",
+      "sharedHeadings": [
+        "How much should I charge for rent?",
+        "Property Address",
+        "Bedrooms",
+        "Baths (Optional)",
+        "Property Type",
+        "Email address",
+        "Join thousands of real estate investors on Baselane",
+        "How to calculate rent for your property",
+        "Do a rental market analysis",
+        "Research rent control laws",
+        "Calculate operating costs",
+        "Determine the value of amenities",
+        "Adjust rent prices for seasonality and inflation",
+        "Final Thoughts"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "rental-property-roi-calculator",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/how-much-should-i-charge-for-rent",
+            "to": "https://www.baselane.com/rental-property-roi-calculator",
+            "href": "https://www.baselane.com/rental-property-roi-calculator",
+            "text": "rental property calculator"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "Property Address",
+            "Type to search for your address",
+            "property-address"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='property-address']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/how-much-should-i-charge-for-rent"
+        },
+        {
+          "kind": "number field",
+          "words": [
+            "Bedrooms",
+            "Enter a number"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='bedrooms']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/how-much-should-i-charge-for-rent"
+        },
+        {
+          "kind": "dropdown",
+          "words": [
+            "Baths (Optional)",
+            "baths"
+          ],
+          "region": "main",
+          "form": "a form",
+          "options": [
+            "Any",
+            "1",
+            "1.5"
+          ],
+          "xpath": "//select[@id='baths']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/how-much-should-i-charge-for-rent"
+        },
+        {
+          "kind": "dropdown",
+          "words": [
+            "Property Type",
+            "property-type"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "options": [
+            "Apartment/Condo",
+            "House/Duplex",
+            "All types"
+          ],
+          "xpath": "//select[@id='property-type']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/how-much-should-i-charge-for-rent"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email address",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/how-much-should-i-charge-for-rent"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Analyze"
+          ],
+          "region": "main",
+          "form": "a form",
+          "disabled": true,
+          "xpath": "//button[normalize-space()='Analyze']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/how-much-should-i-charge-for-rent"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /rental-property-roi-calculator, shares 51% of its layout and 3% of its headings)"
+      }
+    },
+    {
+      "id": "lease-agreement",
+      "name": "LeaseAgreementPage",
+      "urlPatterns": [
+        "/lease-agreement"
+      ],
+      "pages": [
+        "https://www.baselane.com/lease-agreement"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Printable Lease Agreement | Baselane",
+      "sharedHeadings": [
+        "Free Printable Lease Agreement",
+        "Quick & Easy",
+        "Compliant",
+        "Free and Secure",
+        "How to Create a Lease Agreement with Baselane",
+        "Why Use Baselane Lease Template",
+        "No Hidden Fees",
+        "Easy to Customize",
+        "Secure and Legal",
+        "Manage on Baselane",
+        "Frequently Asked Questions",
+        "Get Started with Creating Free Lease Agreement"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "Enter email address",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "xpath": "//div[h1[normalize-space()='Free Printable Lease Agreement']]//input[@name='email']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/lease-agreement"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "GET STARTED FOR FREE"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "xpath": "//div[h1[normalize-space()='Free Printable Lease Agreement']]//button[normalize-space()='Get Started for Free']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/lease-agreement"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Enter email address",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "xpath": "(//input[@name='email'])[2]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/lease-agreement"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "GET STARTED FOR FREE"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "xpath": "(//button[normalize-space()='Get Started for Free'])[2]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/lease-agreement"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /tenant-management/tenant-screening-service, shares 81% of its layout and 4% of its headings)"
+      }
+    },
+    {
+      "id": "free-rental-forms",
+      "name": "FreeRentalFormsPage",
+      "urlPatterns": [
+        "/free-rental-forms-and-templates-for-landlords"
+      ],
+      "pages": [
+        "https://www.baselane.com/free-rental-forms-and-templates-for-landlords"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Free Rentals Forms and Templates for Landlords | Baselane",
+      "sharedHeadings": [
+        "Free rental forms and templates for landlords",
+        "Rental forms",
+        "Legal notices",
+        "General notices",
+        "Late rent notice",
+        "Templates and resources",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "rental-form",
+          "count": 3,
+          "example": {
+            "from": "https://www.baselane.com/free-rental-forms-and-templates-for-landlords",
+            "to": "https://www.baselane.com/rental-form/rental-forms",
+            "href": "/rental-form/rental-forms",
+            "text": "View all"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /rental-form/legal-notices, shares 85% of its layout and 24% of its headings)"
+      }
+    },
+    {
+      "id": "rental-form",
+      "name": "RentalFormPage",
+      "urlPatterns": [
+        "/rental-form/*"
+      ],
+      "pages": [
+        "https://www.baselane.com/rental-form/templates-and-other-resources",
+        "https://www.baselane.com/rental-form/legal-notices",
+        "https://www.baselane.com/rental-form/rental-forms"
+      ],
+      "repeated": true,
+      "knownUrls": 4,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Own your time, not just your properties"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 3 pages read look alike (layout 100% the same, headings 5%) and share the address pattern /rental-form/*; joined by: a listing: nearly the same layout, in one folder pattern (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "about",
+      "name": "AboutPage",
+      "urlPatterns": [
+        "/about"
+      ],
+      "pages": [
+        "https://www.baselane.com/about"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "About | Baselane",
+      "sharedHeadings": [
+        "Real estate runs on Baselane",
+        "Banking that moves real estate forward",
+        "Build what matters",
+        "Deliver clarity and control",
+        "Remove complexity",
+        "Create more freedom",
+        "Meet the founders",
+        "Backed by the best",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /careers, shares 66% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "legal-agreements",
+      "name": "LegalAgreementsPage",
+      "urlPatterns": [
+        "/legal-agreements"
+      ],
+      "pages": [
+        "https://www.baselane.com/legal-agreements"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Legal Agreements | Baselane",
+      "sharedHeadings": [
+        "Legal agreements",
+        "General agreements",
+        "Banking agreements",
+        "Referral program"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "legal-banking-agreements",
+          "count": 5,
+          "example": {
+            "from": "https://www.baselane.com/legal-agreements",
+            "to": "https://www.baselane.com/legal/banking-agreements/baselane-business-deposit-account-agreement",
+            "href": "/legal/banking-agreements/baselane-business-deposit-account-agreement",
+            "text": "Baselane – Thread Bank Business Deposit Account Agreement"
+          }
+        },
+        {
+          "template": "legal-referral-program-baselane",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/legal-agreements",
+            "to": "https://www.baselane.com/legal/referral-program/baselane-rent-collection-referral-program-terms-conditions",
+            "href": "/legal/referral-program/baselane-rent-collection-referral-program-terms-conditions",
+            "text": "Baselane Rent Collection Referral Program: Terms & Conditions"
+          }
+        },
+        {
+          "template": "legal-general-agreements-payment",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/legal-agreements",
+            "to": "https://www.baselane.com/legal/general-agreements/payment-policy",
+            "href": "/legal/general-agreements/payment-policy",
+            "text": "Payment policy"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /legal/general-agreements/payment-policy, shares 74% of its layout and 25% of its headings)"
+      }
+    },
+    {
+      "id": "legal-banking-agreements",
+      "name": "LegalBankingAgreementsPage",
+      "urlPatterns": [
+        "/legal/banking-agreements/*"
+      ],
+      "pages": [
+        "https://www.baselane.com/legal/banking-agreements/electronic-signature-disclosure-and-consent",
+        "https://www.baselane.com/legal/banking-agreements/baselane-business-visa-debit-cardholder-agreement",
+        "https://www.baselane.com/legal/banking-agreements/baselane-business-deposit-account-agreement",
+        "https://www.baselane.com/legal/banking-agreements/baselane-cash-back-agreement",
+        "https://www.baselane.com/legal/banking-agreements/baselane-business-savings-account-agreement"
+      ],
+      "repeated": true,
+      "knownUrls": 5,
+      "titlePattern": null,
+      "sharedHeadings": [],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 5 pages read look alike (layout 83% the same, headings 1% alike once each page's own name is set aside; none is on every page) and share the address pattern /legal/banking-agreements/*; joined by: a listing: nearly the same layout, in one folder pattern (3 comparisons); 7 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 3
+          }
+        ],
+        "apart": 7
+      }
+    },
+    {
+      "id": "legal-general-agreements-terms",
+      "name": "LegalGeneralAgreementsTermsPage",
+      "urlPatterns": [
+        "/legal/general-agreements/terms-of-use"
+      ],
+      "pages": [
+        "https://www.baselane.com/legal/general-agreements/terms-of-use"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Terms of Use | Baselane",
+      "sharedHeadings": [
+        "Terms of use",
+        "Landlord Terms of Use Agreement",
+        "1. ABOUT THE SERVICES",
+        "2. USE OF THE SERVICES",
+        "3. REGISTRATION",
+        "4. RESPONSIBILITY FOR CONTENT",
+        "5. OWNERSHIP",
+        "6. USER CONDUCT",
+        "7. INTERACTIONS WITH OTHER USERS",
+        "8. FEES AND PURCHASE TERMS",
+        "9. CONFIDENTIALITY",
+        "10. INDEMNIFICATION",
+        "11. DISCLAIMER OF WARRANTIES AND CONDITIONS",
+        "12. LIMITATION OF LIABILITY",
+        "13. MONITORING AND ENFORCEMENT",
+        "14. TERM AND TERMINATION",
+        "15. THIRD-PARTY SERVICES",
+        "16. GENERAL PROVISIONS",
+        "Tenant Terms of Use Agreement",
+        "9. CONFIDENTIALITY AND PRIVACY",
+        "10. DISCLAIMER OF WARRANTIES AND CONDITIONS",
+        "11. AI Services",
+        "16. GENERAL PROVISIONS."
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "legal-general-agreements-payment",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/legal/general-agreements/terms-of-use",
+            "to": "https://www.baselane.com/legal/general-agreements/payment-policy",
+            "href": "https://www.baselane.com/legal/general-agreements/payment-policy",
+            "text": "PAYMENT POLICY"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /legal/banking-agreements/electronic-signature-disclosure-and-consent, shares 79% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "security",
+      "name": "SecurityPage",
+      "urlPatterns": [
+        "/security"
+      ],
+      "pages": [
+        "https://www.baselane.com/security"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Security | Baselane",
+      "sharedHeadings": [
+        "Security built for the way real estate investors bank",
+        "How we keep your funds safe",
+        "FDIC insurance",
+        "Secure financial networks",
+        "Visa® Zero Liability",
+        "24/7 fraud monitoring",
+        "Trusted partners",
+        "How we protect your account",
+        "Multi-factor authentication",
+        "Identity verification",
+        "Role-based access",
+        "How we secure your data",
+        "Robust encryption",
+        "Tokenized data",
+        "Proactive security audits"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /landlord-referral, shares 65% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "partner-with-us",
+      "name": "PartnerWithUsPage",
+      "urlPatterns": [
+        "/partner-with-us"
+      ],
+      "pages": [
+        "https://www.baselane.com/partner-with-us"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Partner With Us | Baselane",
+      "sharedHeadings": [
+        "Partner and grow your revenue",
+        "Who are our partners?",
+        "Real estate agent and broker",
+        "Digital marketer and blogger",
+        "Investor, property manager, and tenant",
+        "The benefits",
+        "Referral",
+        "Commission",
+        "Marketing",
+        "Unique Content",
+        "Support",
+        "Features",
+        "How the Baselane affiliate program works",
+        "Join the Baselane affiliate program",
+        "Join Baselane’s affiliate network",
+        "Advertise",
+        "Earn",
+        "Become a Baselane affiliate"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /landlord-referral, shares 70% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "landlord-referral",
+      "name": "LandlordReferralPage",
+      "urlPatterns": [
+        "/landlord-referral"
+      ],
+      "pages": [
+        "https://www.baselane.com/landlord-referral"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Landlord Referral Program | Baselane",
+      "sharedHeadings": [
+        "Earn $100 per referral",
+        "How it works",
+        "Send an invite",
+        "Sign up via link",
+        "Meet the rent goal",
+        "Get paid",
+        "Ready to earn up to $1,000 this year?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "legal-referral-program-baselane",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/landlord-referral",
+            "to": "https://www.baselane.com/legal/referral-program/baselane-rent-collection-referral-program-terms-conditions",
+            "href": "https://www.baselane.com/legal/referral-program/baselane-rent-collection-referral-program-terms-conditions",
+            "text": "Terms apply.",
+            "newTab": true
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /partner-with-us, shares 70% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "in-the-news",
+      "name": "InTheNewsPage",
+      "urlPatterns": [
+        "/in-the-news"
+      ],
+      "pages": [
+        "https://www.baselane.com/in-the-news"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "In The News | Baselane",
+      "sharedHeadings": [
+        "The latest from Baselane",
+        "The future of real estate banking is here",
+        "Introducing Baselane Banking",
+        "Financial tools built for real estate investors",
+        "Unmatched banking for real estate investors"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /legal-agreements, shares 61% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "legal-referral-program-baselane",
+      "name": "LegalReferralProgramBaselanePage",
+      "urlPatterns": [
+        "/legal/referral-program/baselane-rent-collection-referral-program-terms-conditions"
+      ],
+      "pages": [
+        "https://www.baselane.com/legal/referral-program/baselane-rent-collection-referral-program-terms-conditions"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Baselane Rent Collection Referral Program: Terms & Conditions | Baselane",
+      "sharedHeadings": [
+        "Baselane Referral Program: Terms & Conditions",
+        "Eligibility",
+        "How It Works",
+        "Qualified Referrals",
+        "Conditions for Receiving Reward",
+        "Liability Release",
+        "Applicable Law",
+        "Referrer’s Code of Conduct",
+        "Inappropriate Behavior",
+        "Privacy",
+        "Reservations of Rights"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /legal/banking-agreements/baselane-cash-back-agreement, shares 89% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "airbnb-hosts",
+      "name": "AirbnbHostsPage",
+      "urlPatterns": [
+        "/airbnb-hosts"
+      ],
+      "pages": [
+        "https://www.baselane.com/airbnb-hosts"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Banking for Airbnb Hosts | Baselane",
+      "sharedHeadings": [
+        "Banking built for Airbnb hosts",
+        "Get fast payouts, low fees, and full control",
+        "Balance your books while you bank",
+        "Get paid faster without fees",
+        "Delegate spend without losing control",
+        "Control where it counts",
+        "Get started in minutes",
+        "Open account",
+        "Connect Airbnb",
+        "Get paid fast",
+        "See how we stack up",
+        "Clear results",
+        "FAQs",
+        "How do next-day Airbnb payouts work?",
+        "How long does an Airbnb payout take?",
+        "Does Baselane charge Airbnb payout fees?",
+        "What are the key features of Baselane's banking platform for Airbnb hosts?",
+        "Is my money insured with Baselane?",
+        "How does Baselane secure my funds?",
+        "Own your time, not just your properties"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /short-term-rentals, shares 63% of its layout and 25% of its headings)"
+      }
+    },
+    {
+      "id": "rental-property-loans-quiz",
+      "name": "RentalPropertyLoansQuizPage",
+      "urlPatterns": [
+        "/rental-property-loans-quiz"
+      ],
+      "pages": [
+        "https://www.baselane.com/rental-property-loans-quiz"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Rental Property Loans Quiz",
+      "sharedHeadings": [
+        "Get matched with a top lender for your rental property",
+        "Please wait, we're searching for a best fit lender!"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /webinars/anderson-tax-webinar, shares 53% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "rental-property-roi-calculator",
+      "name": "RentalPropertyRoiCalculatorPage",
+      "urlPatterns": [
+        "/rental-property-roi-calculator"
+      ],
+      "pages": [
+        "https://www.baselane.com/rental-property-roi-calculator"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Rental Property ROI Calculator | Baselane",
+      "sharedHeadings": [
+        "Rental property calculator",
+        "Join thousands of real estate investors on Baselane",
+        "How to Calculate Rental Property ROI?",
+        "Why Use a Rental Property Calculator?",
+        "How To Calculate Rental Property Returns?",
+        "What is Return on Investment (ROI) for a Rental Property?",
+        "What is Annual Cash Flow for a Rental Property?",
+        "What is Net Operating Income for a Rental Property?",
+        "What is Cash on Cash Return for Rental Property?",
+        "What is the CAP Rate for a Rental Property?",
+        "What is the 50% Rule?",
+        "What is the 1% Rule?",
+        "How to Evaluate a Rental Property ROI?\u200b",
+        "How to Calculate ROI for Rental Property Investments?",
+        "What is a Good ROI for Rental Properties in 2025?",
+        "How Can I Increase My Rental Property ROI?"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /how-much-should-i-charge-for-rent, shares 51% of its layout and 3% of its headings)"
+      }
+    },
+    {
+      "id": "legal-general-agreements-payment",
+      "name": "LegalGeneralAgreementsPaymentPage",
+      "urlPatterns": [
+        "/legal/general-agreements/payment-policy"
+      ],
+      "pages": [
+        "https://www.baselane.com/legal/general-agreements/payment-policy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Payment Policy | Baselane",
+      "sharedHeadings": [
+        "Payment policy"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /legal/general-agreements/privacy-policy, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "tenant-management-tenant-screening",
+      "name": "TenantManagementTenantScreeningPage",
+      "urlPatterns": [
+        "/tenant-management/tenant-screening-service"
+      ],
+      "pages": [
+        "https://www.baselane.com/tenant-management/tenant-screening-service"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Free Tenant Screening Service for Landlords | Baselane",
+      "sharedHeadings": [
+        "Tenant Screening That Actually Works",
+        "Next-generation tenant screening, credit check, and background check service",
+        "See How We Stack Up",
+        "Reports you can rely on, results in minutes",
+        "Rental application",
+        "ID Verification",
+        "Income verification",
+        "Credit report",
+        "Eviction report",
+        "Criminal report",
+        "Flexible, transparent pricing — free for landlords",
+        "Find great tenants and manage your rentals — all in one place",
+        "Organize & grow your money with Banking & Bookkeeping built for landlords",
+        "Fast, easy & comprehensive tenant screening",
+        "Frequently asked questions",
+        "Hand over the keys with confidence"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "Enter email address",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "xpath": "//form[div[normalize-space()='Start Screening']]//input[@name='email']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/tenant-management/tenant-screening-service"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "START SCREENING"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "xpath": "//button[normalize-space()='Start Screening']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/tenant-management/tenant-screening-service"
+        },
+        {
+          "kind": "checkbox",
+          "words": [
+            "enhanced-report"
+          ],
+          "region": "main",
+          "xpath": "//div[div[normalize-space()='Criminal Report']]//input[@name='enhanced-report']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/tenant-management/tenant-screening-service"
+        },
+        {
+          "kind": "checkbox",
+          "words": [
+            "enhanced-report"
+          ],
+          "region": "main",
+          "xpath": "//div[div[normalize-space()='Eviction Report']]//input[@name='enhanced-report']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/tenant-management/tenant-screening-service"
+        },
+        {
+          "kind": "checkbox",
+          "words": [
+            "enhanced-report"
+          ],
+          "region": "main",
+          "xpath": "//div[div[normalize-space()='Income Verification']]//input[@name='enhanced-report']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/tenant-management/tenant-screening-service"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Enter email address",
+            "email"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "xpath": "//form[div[normalize-space()='Screen Today']]//input[@name='email']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/tenant-management/tenant-screening-service"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "SCREEN TODAY"
+          ],
+          "region": "main",
+          "form": "Email Form",
+          "xpath": "//button[normalize-space()='Screen Today']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.baselane.com/tenant-management/tenant-screening-service"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /lease-agreement, shares 81% of its layout and 4% of its headings)"
+      }
+    },
+    {
+      "id": "author",
+      "name": "AuthorPage",
+      "urlPatterns": [
+        "/author/*"
+      ],
+      "pages": [
+        "https://www.baselane.com/author/candice-reevees",
+        "https://www.baselane.com/author/saad-dar"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Own your time, not just your properties"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "resource",
+          "count": 10,
+          "example": {
+            "from": "https://www.baselane.com/author/candice-reevees",
+            "to": "https://www.baselane.com/resources/sofi-bank-alternatives",
+            "href": "/resources/sofi-bank-alternatives",
+            "text": "Real Estate Banking October 30, 2026 7 SoFi Bank alternatives for landlords and…"
+          }
+        },
+        {
+          "template": "category",
+          "count": 4,
+          "example": {
+            "from": "https://www.baselane.com/author/candice-reevees",
+            "to": "https://www.baselane.com/category/insurance",
+            "href": "/category/insurance",
+            "text": "Insurance"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "search field",
+          "words": [
+            "Search…",
+            "query"
+          ],
+          "region": "main",
+          "form": "search",
+          "required": true,
+          "xpath": "//input[@id='search']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.baselane.com/author/candice-reevees"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 2 pages read look alike (layout 100% the same, headings 1%) and share the address pattern /author/*; joined by: a listing: nearly the same layout, in one folder pattern (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "rental-property-loans-heloc",
+      "name": "RentalPropertyLoansHelocPage",
+      "urlPatterns": [
+        "/rental-property-loans/heloc-investment-property"
+      ],
+      "pages": [
+        "https://www.baselane.com/rental-property-loans/heloc-investment-property"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "HELOC for Investment Property",
+      "sharedHeadings": [
+        "Unlock your home’s value with a flexible HELOC in minutes",
+        "Why choose a Figure HELOC",
+        "What is a HELOC and how does it work?",
+        "Benefits of a HELOC for landlords",
+        "Use equity to fund your first rental property purchase",
+        "Renovate or rehab to boost property value and rent",
+        "Finance a house hack or Airbnb setup",
+        "Stay liquid without cash-out refinancing",
+        "Leverage your existing home to scale your rental business",
+        "Interest-only payments = more cash flow flexibility",
+        "How Figure's HELOC compares",
+        "How to apply for a HELOC by Figure",
+        "HELOC eligibility requirements",
+        "FAQs",
+        "What is a Home Equity Line of Credit (HELOC)?",
+        "How do HELOC loans work?",
+        "What are the eligibility requirements for a HELOC loan from Baselane?",
+        "How much can I borrow with a HELOC loan?",
+        "Does Baselane offer a fixed-rate HELOC loan?",
+        "Does Baselane offer Home Equity and HELOC loans?",
+        "How can I access the money in my HELOC from Baselane?",
+        "Does Baselane require an appraisal for a HELOC loan?",
+        "Can I refinance a HELOC loan?",
+        "How do I repay my HELOC loan?",
+        "What's the difference between a home equity loan and a HELOC?",
+        "Get your personalized HELOC rate in minutes",
+        "No hard credit check. No bank runaround. Just real capital — made for landlords."
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "rental-property-loans-quiz",
+          "count": 1,
+          "example": {
+            "from": "https://www.baselane.com/rental-property-loans/heloc-investment-property",
+            "to": "https://www.baselane.com/rental-property-loans-quiz",
+            "href": "https://www.baselane.com/rental-property-loans-quiz",
+            "text": "Find my rate"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /careers, shares 56% of its layout and 0% of its headings)"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.baselane.com/terms-of-use/",
+      "reason": "duplicate of https://www.baselane.com/legal/general-agreements/terms-of-use"
+    },
+    {
+      "url": "https://www.baselane.com/electronic-signature-disclosure-and-consent/",
+      "reason": "duplicate of https://www.baselane.com/legal/banking-agreements/electronic-signature-disclosure-and-consent"
+    },
+    {
+      "url": "https://www.baselane.com/privacy-policy/",
+      "reason": "duplicate of https://www.baselane.com/legal/general-agreements/privacy-policy"
+    },
+    {
+      "url": "https://www.baselane.com/baselane-rent-collection-referral-program-terms-condition/",
+      "reason": "answered 404 (a broken link)"
+    },
+    {
+      "url": "https://www.baselane.com/how-it-works/",
+      "reason": "answered 404 (a broken link)"
+    },
+    {
+      "url": "https://www.baselane.com/sign-up",
+      "reason": "answered 404 (a broken link)"
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "brokenLinks": [
+    {
+      "url": "https://www.baselane.com/baselane-rent-collection-referral-program-terms-condition",
+      "status": 404,
+      "linkedFrom": [
+        "https://www.baselane.com/product-updates"
+      ]
+    },
+    {
+      "url": "https://www.baselane.com/how-it-works",
+      "status": 404,
+      "linkedFrom": [
+        "https://www.baselane.com/baselane-rent-collection-referral-program-terms-condition",
+        "https://www.baselane.com/tenant-management/tenant-screening-service",
+        "https://www.baselane.com/sign-up",
+        "https://www.baselane.com/resources/rental-property-bookkeeping-accounting-statistics"
+      ]
+    },
+    {
+      "url": "https://www.baselane.com/sign-up",
+      "status": 404,
+      "linkedFrom": [
+        "https://www.baselane.com/resources/tax-preparation-software-rental-property"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "code": "SITE-02",
+      "severity": "major",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "3 broken links: the site links to addresses that answer an error",
+      "where": [
+        {
+          "url": "https://www.baselane.com/how-it-works",
+          "says": "answered 404; linked from /baselane-rent-collection-referral-program-terms-condition, /tenant-management/tenant-screening-service, /sign-up, /resources/rental-property-bookkeeping-accounting-statistics",
+          "link": {
+            "paths": [
+              "/how-it-works",
+              "/how-it-works/"
+            ],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/baselane-rent-collection-referral-program-terms-condition",
+              "/tenant-management/tenant-screening-service",
+              "/sign-up",
+              "/resources/rental-property-bookkeeping-accounting-statistics"
+            ],
+            "more": 0,
+            "why": "broken"
+          }
+        },
+        {
+          "url": "https://www.baselane.com/baselane-rent-collection-referral-program-terms-condition",
+          "says": "answered 404; linked from /product-updates",
+          "link": {
+            "paths": [
+              "/baselane-rent-collection-referral-program-terms-condition",
+              "/baselane-rent-collection-referral-program-terms-condition/"
+            ],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/product-updates"
+            ],
+            "more": 0,
+            "why": "broken"
+          }
+        },
+        {
+          "url": "https://www.baselane.com/sign-up",
+          "says": "answered 404; linked from /resources/tax-preparation-software-rental-property",
+          "link": {
+            "paths": [
+              "/sign-up"
+            ],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/resources/tax-preparation-software-rental-property"
+            ],
+            "more": 0,
+            "why": "broken"
+          }
+        }
+      ],
+      "why": "A visitor who follows one of these links reaches an error instead of the page promised.",
+      "fix": "Point each link at a page that exists, or bring the page back (or redirect its old address to where it went)."
+    },
+    {
+      "code": "SITE-07",
+      "severity": "major",
+      "title": "At least 7 links and buttons on 94 pages have nothing for a screen reader to say",
+      "where": [
+        {
+          "url": "https://www.baselane.com/",
+          "says": "`<a href=\"https://www.facebook.com/baselanehq\">`, on every page"
+        },
+        {
+          "url": "https://www.baselane.com/",
+          "says": "`<a href=\"https://www.instagram.com/baselanehq/\">`, on every page"
+        },
+        {
+          "url": "https://www.baselane.com/",
+          "says": "`<a href=\"https://www.linkedin.com/company/baselane\">`, on every page"
+        },
+        {
+          "url": "https://www.baselane.com/",
+          "says": "`<a href=\"https://www.youtube.com/@baselane\">`, on every page"
+        },
+        {
+          "url": "https://www.baselane.com/resources/str-idle-cash-strategies",
+          "says": "`<a href=\"#\">`, on 44 pages: /resources/str-idle-cash-strategies, /resources/banks-landlords-tennessee, /resources/common-airbnb-expenses and 41 more"
+        },
+        {
+          "url": "https://www.baselane.com/legal/general-agreements/privacy-policy",
+          "says": "`<a href=\"https://plaid.com/legal/\">`"
+        },
+        {
+          "url": "https://www.baselane.com/partner-with-us",
+          "says": "`<a href=\"https://www.youtube.com/watch?v=VOvzn3fYUas\">`"
+        }
+      ],
+      "listed": [
+        "link or button",
+        "links and buttons"
+      ],
+      "unlisted": "Up to 69 more may not be listed: the crawl notes the first 5 different ones on each page (/our-customers showed 18, 5 listed; /resources showed 12, 5 listed; /free-rental-forms-and-templates-for-landlords showed 12, 5 listed; and 40 more pages).",
+      "why": "A blind visitor hears only \"link\" or \"button\", with no idea where it goes or what it does. Accessibility audits flag it under WCAG 4.1.2 (Name, Role, Value), the standard that laws such as the ADA and the European Accessibility Act are commonly measured by; an automated read shows a likely barrier, not a legal finding, so a person confirms each one.",
+      "fix": "Give each one words: visible text, an aria-label, or an alt on the image inside it (an icon link to a cart: aria-label=\"Cart\")."
+    },
+    {
+      "code": "SITE-33",
+      "severity": "major",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "3 links to other sites lead nowhere: the pages are gone",
+      "where": [
+        {
+          "url": "https://ipropertymanagement.com/research/landlord-statistics",
+          "says": "its name no longer resolves: the site is gone; linked from /resources/rental-property-bookkeeping-accounting-statistics, /resources/rental-property-roi-statistics",
+          "link": {
+            "paths": [],
+            "status": null,
+            "answer": "its name no longer resolves: the site is gone",
+            "from": [
+              "/resources/rental-property-bookkeeping-accounting-statistics",
+              "/resources/rental-property-roi-statistics"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        },
+        {
+          "url": "https://www.tn.gov/commerce.html",
+          "says": "nothing takes the connection; linked from /resources/banks-landlords-tennessee",
+          "link": {
+            "paths": [],
+            "status": null,
+            "answer": "nothing takes the connection",
+            "from": [
+              "/resources/banks-landlords-tennessee"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        },
+        {
+          "url": "https://help.www.baselane.com/en/articles/5005968-how-do-i-add-a-payment-method-to-baselane",
+          "says": "its name no longer resolves: the site is gone; linked from /product-updates",
+          "link": {
+            "paths": [],
+            "status": null,
+            "answer": "its name no longer resolves: the site is gone",
+            "from": [
+              "/product-updates"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        }
+      ],
+      "why": "Sites move and close: a visitor who follows one of these links meets an error page, or nothing at all, on someone else's site, reached from this one.",
+      "fix": "Point each link at where the page lives now, or take it out. The suite's link report asks every one again on each run, and fails when one that answered stops."
+    },
+    {
+      "code": "SITE-08",
+      "severity": "major",
+      "title": "1 form field on 1 page has no label",
+      "where": [
+        {
+          "url": "https://www.baselane.com/tenant-management/tenant-screening-service",
+          "says": "`<input name=\"enhanced-report\">`"
+        }
+      ],
+      "listed": [
+        "form field",
+        "form fields"
+      ],
+      "repeated": "Each line stands for every one alike on a page: /tenant-management/tenant-screening-service has 3 like the one listed.",
+      "why": "A screen reader announces a field with no label as \"edit text\", so a blind visitor cannot tell what to type. Accessibility audits fail it.",
+      "fix": "Give each field a <label for=\"its id\"> (each id used once on the page), or an aria-label."
+    },
+    {
+      "code": "SITE-21",
+      "severity": "major",
+      "title": "The site's own scripts throw 1 error on 3 pages",
+      "where": [
+        {
+          "url": "https://www.baselane.com/rental-form/templates-and-other-resources",
+          "says": "Failed to execute 'getComputedStyle' on 'Window': parameter 1 is not of type 'Element'., on 3 pages: /rental-form/templates-and-other-resources, /rental-form/legal-notices, /rental-form/rental-forms"
+        }
+      ],
+      "listed": [
+        "error",
+        "errors"
+      ],
+      "why": "An error nothing catches stops the script that threw it: whatever it was doing (a form's checks, a cart, tracking) is left undone. Visitors never report it; it is seen only in the browser's console.",
+      "fix": "Open the page with the browser's developer tools, read the console, and fix each error where its stack points."
+    },
+    {
+      "code": "SITE-15",
+      "severity": "minor",
+      "title": "41 pages have several main headings (h1)",
+      "where": [
+        {
+          "url": "https://www.baselane.com/resources/str-idle-cash-strategies",
+          "says": "3 h1: `Idle Cash Strategies for Co-Hosts with 11+ Units`, `Join thousands of real estate investors on Baselane`, `Related articles`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/banks-landlords-tennessee",
+          "says": "4 h1: `Best banks for landlords in Tennessee (2026)`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/common-airbnb-expenses",
+          "says": "4 h1: `Common Airbnb expenses & how to track them`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources",
+          "says": "4 h1: `Featured articles`, `Rental market trends`, `Real estate banking`"
+        },
+        {
+          "url": "https://www.baselane.com/webinars",
+          "says": "2 h1: `Featured masterclasses`, `Latest masterclasses`"
+        },
+        {
+          "url": "https://www.baselane.com/webinars/zachary-kepes-1m-dollar-self-management-masterclass",
+          "says": "2 h1: `Zachary Keeps | 1 Million Dollar Self-Management Masterclass`, `4,000 deals. $1M in profits. 0 property managers.`"
+        },
+        {
+          "url": "https://www.baselane.com/webinars/ets-making-every-dollar-count",
+          "says": "2 h1: `ETS | Making Every Dollar Count`, `Is your tax strategy helping your portfolio grow — or quietly costing you thousa`"
+        },
+        {
+          "url": "https://www.baselane.com/webinars/anderson-tax-webinar",
+          "says": "2 h1: `Real estate tax strategies to win your year-end`, `Are You Overpaying on Rental Taxes?`"
+        },
+        {
+          "url": "https://www.baselane.com/product-updates",
+          "says": "6 h1: `Product updates`, `Join thousands of real estate investors on Baselane`, `Summer 2026 Updates: A new look, same day ACH payments, and improved mobile app`"
+        },
+        {
+          "url": "https://www.baselane.com/how-much-should-i-charge-for-rent",
+          "says": "2 h1: `How much should I charge for rent?`, `Join thousands of real estate investors on Baselane`"
+        },
+        {
+          "url": "https://www.baselane.com/free-rental-forms-and-templates-for-landlords",
+          "says": "5 h1: `Free rental forms and templates for landlords`, `Rental forms`, `Legal notices`"
+        },
+        {
+          "url": "https://www.baselane.com/rental-form/templates-and-other-resources",
+          "says": "2 h1: `Free rental forms and templates for landlords`, `Templates and Other Resources`"
+        },
+        {
+          "url": "https://www.baselane.com/rental-form/legal-notices",
+          "says": "2 h1: `Free rental forms and templates for landlords`, `Legal Notices`"
+        },
+        {
+          "url": "https://www.baselane.com/rental-form/rental-forms",
+          "says": "2 h1: `Free rental forms and templates for landlords`, `Rental Forms`"
+        },
+        {
+          "url": "https://www.baselane.com/rental-property-roi-calculator",
+          "says": "2 h1: `Rental property calculator`, `Join thousands of real estate investors on Baselane`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/tax-preparation-software-rental-property",
+          "says": "4 h1: `Best tax preparation software for rental property in 2027`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/how-to-quickly-find-tenants-for-your-rental-property",
+          "says": "4 h1: `How to Quickly Find Tenants for Your Rental Property`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/operating-accounts-property-management-companies",
+          "says": "4 h1: `7 Best operating accounts for property management companies`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/landlords-ultimate-guide-to-taxes-how-to-deduct-taxes",
+          "says": "4 h1: `Landlord's Ultimate Guide to Taxes: How to Deduct Taxes`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/best-banks-for-profit-first-real-estate-investors",
+          "says": "4 h1: `5 Best Banks for Profit-First Real Estate Investors`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/high-yield-savings-accounts-rental-property-owners",
+          "says": "4 h1: `High-Yield Online Savings Account Benefits for Rental Property Owners`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/banks-built-in-bookkeeping-property-managers",
+          "says": "4 h1: `7 Best banks with built-in bookkeeping for property managers`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/rental-property-bookkeeping-accounting-statistics",
+          "says": "4 h1: `28 rental property bookkeeping and accounting statistics`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/setting-up-bank-account-for-sole-proprietorship",
+          "says": "4 h1: `How to Set Up a Bank Account as a Sole Proprietorship Landlord in 2026`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/rental-property-roi-statistics",
+          "says": "4 h1: `28 Rental Property ROI Statistics That Shape Investment Strategy in 2026`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/real-estate-income-statement",
+          "says": "4 h1: `Real Estate Income Statement 2026: Free Template & Examples`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/sofi-bank-alternatives",
+          "says": "4 h1: `7 SoFi Bank alternatives for landlords and real estate investors`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/how-to-open-sub-bank-account",
+          "says": "4 h1: `How to Open a Sub Bank Account for Rentals`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/separate-bank-account-for-llcs",
+          "says": "4 h1: `Separate bank accounts for LLCs: rules & best options for 2027`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/landlord-studio-reviews",
+          "says": "4 h1: `Landlord Studio reviews 2026`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/tax-guide-for-buying-selling-real-estate-in-2022",
+          "says": "4 h1: `Tax Guide for Buying & Selling Real Estate`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/1031-exchange-rules-real-estate-investors",
+          "says": "4 h1: `1031 Exchange Rules for Real Estate Investors`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/banks-landlords-ohio",
+          "says": "4 h1: `Best banks for landlords in Ohio (2026)`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/cost-segregation-bonus-depreciation",
+          "says": "4 h1: `Cost segregation and bonus depreciation (2026 guide)`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/security-deposit-for-rent-payments",
+          "says": "4 h1: `Security deposit for rent: What it is, how much, and when it's due`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/what-is-ach-direct-deposit-landlord-guide",
+          "says": "4 h1: `A Complete Investor's Guide to ACH Direct Deposit (2026)`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/property-management-industry-statistics",
+          "says": "4 h1: `32 Property management industry statistics (2026)`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/chart-of-accounts-real-estate",
+          "says": "4 h1: `Chart of Accounts for Real Estate Investors in 2026`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/business-bank-accounts-property-managers",
+          "says": "5 h1: `10 best business bank accounts for property managers`, `Join thousands of real estate investors on Baselane`, `10 best business banking accounts for property managers`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/best-online-hoa-bank-account",
+          "says": "4 h1: `Best Online HOA Bank Account & Financial Services for 2026`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        },
+        {
+          "url": "https://www.baselane.com/resources/return-on-investment-rental-property",
+          "says": "4 h1: `How to calculate return on investment for a rental property in 2027`, `Join thousands of real estate investors on Baselane`, `FAQs`"
+        }
+      ],
+      "why": "Screen reader users jump to the h1 to learn what a page is, and search engines read it as the page's subject; none, or several competing, says neither.",
+      "fix": "Give each page one h1 naming what it shows; the site's name in the header is not it."
+    },
+    {
+      "code": "SITE-17",
+      "severity": "minor",
+      "title": "20 pages have no description for search results",
+      "where": [
+        {
+          "url": "https://www.baselane.com/webinars/zachary-kepes-1m-dollar-self-management-masterclass",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/webinars/ets-making-every-dollar-count",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/webinar/real-estate-investing",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/webinars/anderson-tax-webinar",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/product-updates",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/webinar/rental-payments",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/rental-form/templates-and-other-resources",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/rental-form/legal-notices",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/legal-agreements",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/legal/banking-agreements/electronic-signature-disclosure-and-consent",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/legal/banking-agreements/baselane-business-visa-debit-cardholder-agreement",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/legal/banking-agreements/baselane-business-deposit-account-agreement",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/webinar/tax-preparation",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/rental-form/rental-forms",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/legal/banking-agreements/baselane-cash-back-agreement",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/legal/referral-program/baselane-rent-collection-referral-program-terms-conditions",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/rental-property-loans-quiz",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/legal/banking-agreements/baselane-business-savings-account-agreement",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/webinar/bookkeeping",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.baselane.com/legal/general-agreements/payment-policy",
+          "says": "no meta description"
+        }
+      ],
+      "why": "Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.",
+      "fix": "Give each page a <meta name=\"description\"> of a sentence or two saying what it offers."
+    },
+    {
+      "code": "SITE-04",
+      "severity": "minor",
+      "title": "10 different pages share one title",
+      "where": [
+        {
+          "url": "https://www.baselane.com/webinars/zachary-kepes-1m-dollar-self-management-masterclass",
+          "says": "titled `Baselane — Main Website`, shows `Zachary Keeps | 1 Million Dollar Self-Management Masterclass`"
+        },
+        {
+          "url": "https://www.baselane.com/webinars/ets-making-every-dollar-count",
+          "says": "titled `Baselane — Main Website`, shows `ETS | Making Every Dollar Count`"
+        },
+        {
+          "url": "https://www.baselane.com/webinar/real-estate-investing",
+          "says": "titled `Baselane — Main Website`, shows `Real Estate Investing`"
+        },
+        {
+          "url": "https://www.baselane.com/webinars/anderson-tax-webinar",
+          "says": "titled `Baselane — Main Website`, shows `Real estate tax strategies to win your year-end`"
+        },
+        {
+          "url": "https://www.baselane.com/webinar/rental-payments",
+          "says": "titled `Baselane — Main Website`, shows `Rental Payments`"
+        },
+        {
+          "url": "https://www.baselane.com/rental-form/templates-and-other-resources",
+          "says": "titled `Baselane — Main Website`, shows `Free rental forms and templates for landlords`"
+        },
+        {
+          "url": "https://www.baselane.com/rental-form/legal-notices",
+          "says": "titled `Baselane — Main Website`, shows `Free rental forms and templates for landlords`"
+        },
+        {
+          "url": "https://www.baselane.com/webinar/tax-preparation",
+          "says": "titled `Baselane — Main Website`, shows `Tax Preparation`"
+        },
+        {
+          "url": "https://www.baselane.com/rental-form/rental-forms",
+          "says": "titled `Baselane — Main Website`, shows `Free rental forms and templates for landlords`"
+        },
+        {
+          "url": "https://www.baselane.com/webinar/bookkeeping",
+          "says": "titled `Baselane — Main Website`, shows `Bookkeeping`"
+        }
+      ],
+      "why": "Search results, bookmarks and browser tabs show the title: pages that share one can't be told apart, and a page without one shows its address.",
+      "fix": "Give each page a title of its own that names what it shows (in a single-page app, set it on each route)."
+    },
+    {
+      "code": "SITE-03",
+      "severity": "minor",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "7 of the site's own links redirect before they arrive",
+      "where": [
+        {
+          "url": "https://www.baselane.com/baselane-rent-collection-referral-program-terms-conditions",
+          "says": "301 to /legal/referral-program/baselane-rent-collection-referral-program-terms-conditions"
+        },
+        {
+          "url": "https://www.baselane.com/terms-of-use/",
+          "says": "301, 301 to /legal/general-agreements/terms-of-use"
+        },
+        {
+          "url": "https://www.baselane.com/airbnb-hosts/",
+          "says": "301 to /airbnb-hosts"
+        },
+        {
+          "url": "https://www.baselane.com/electronic-signature-disclosure-and-consent/",
+          "says": "301, 301 to /legal/banking-agreements/electronic-signature-disclosure-and-consent"
+        },
+        {
+          "url": "https://www.baselane.com/privacy-policy/",
+          "says": "301, 301 to /legal/general-agreements/privacy-policy"
+        },
+        {
+          "url": "https://www.baselane.com/baselane-rent-collection-referral-program-terms-condition/",
+          "says": "301 to /baselane-rent-collection-referral-program-terms-condition"
+        },
+        {
+          "url": "https://www.baselane.com/how-it-works/",
+          "says": "301 to /how-it-works"
+        }
+      ],
+      "why": "Every click on one of these links costs an extra round trip before the page starts loading, and search engines see one page at two addresses.",
+      "fix": "Link to each page's final address (with or without its trailing slash, as the server serves it)."
+    },
+    {
+      "code": "SITE-18",
+      "severity": "minor",
+      "title": "3 addresses go through a chain of redirects",
+      "where": [
+        {
+          "url": "https://www.baselane.com/legal/general-agreements/terms-of-use",
+          "says": "/terms-of-use/ → /terms-of-use → /legal/general-agreements/terms-of-use (301, 301)"
+        },
+        {
+          "url": "https://www.baselane.com/legal/banking-agreements/electronic-signature-disclosure-and-consent",
+          "says": "/electronic-signature-disclosure-and-consent/ → /electronic-signature-disclosure-and-consent → /legal/banking-agreements/electronic-signature-disclosure-and-consent (301, 301)"
+        },
+        {
+          "url": "https://www.baselane.com/legal/general-agreements/privacy-policy",
+          "says": "/privacy-policy/ → /privacy-policy → /legal/general-agreements/privacy-policy (301, 301)"
+        }
+      ],
+      "why": "Each redirect is another round trip before the page starts to load, and search engines may give up on a long chain.",
+      "fix": "Redirect each old address straight to the final one, and link to the final address.",
+      "listed": [
+        "address",
+        "addresses"
+      ]
+    },
+    {
+      "code": "SITE-41",
+      "severity": "minor",
+      "title": "2 form fields on 8 pages have no visible label, only a placeholder",
+      "where": [
+        {
+          "url": "https://www.baselane.com/category/real-estate-investing",
+          "says": "`<input name=\"query\">`, on 6 pages: /category/real-estate-investing, /category/taxes, /category/insurance and 3 more"
+        },
+        {
+          "url": "https://www.baselane.com/lease-agreement",
+          "says": "`<input name=\"email\">`, on 2 pages: /lease-agreement, /tenant-management/tenant-screening-service"
+        }
+      ],
+      "listed": [
+        "form field",
+        "form fields"
+      ],
+      "repeated": "Each line stands for every one alike on a page: /lease-agreement has 2 like the one listed; /tenant-management/tenant-screening-service has 2 like the one listed.",
+      "why": "A screen reader reads the placeholder out, so the field is named; but the placeholder vanishes once typing starts, so a visitor who looks back cannot see what the field was for, and placeholder text is often too faint to read. Accessibility audits flag it.",
+      "fix": "Give each field a visible <label for=\"its id\">; keep the placeholder, if at all, as an example of what to type."
+    },
+    {
+      "code": "SITE-29",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site publishes no security.txt, the file that tells security researchers whom to contact: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.baselane.com/.well-known/security.txt",
+          "says": "answered 404"
+        }
+      ],
+      "why": "Researchers who find a security problem look for /.well-known/security.txt to know whom to tell (RFC 9116); without it they may not report it, or report it publicly.",
+      "fix": "Publish /.well-known/security.txt with a Contact line (an email address or a form) and an Expires line."
+    },
+    {
+      "code": "SITE-39",
+      "severity": "info",
+      "unconfirmed": true,
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "1 link to another site did not answer the crawler: unconfirmed (many sites block automated visitors); open it in a browser",
+      "where": [
+        {
+          "url": "https://www.businesswire.com/news/home/20250630037317/en/BiggerPockets-Taps-Baselane-to-Deliver-Automated-Banking-and-Financial-Management-to-Over-3-Million-Real-Estate-Investors",
+          "says": "no answer in time, asked twice; linked from /product-updates",
+          "offSite": true
+        }
+      ],
+      "why": "Many sites block an automated visitor, or answer it slowly, while they answer a person: the crawler cannot tell a site that turned it away from one that is down, so this is not said as a fact.",
+      "fix": "Open each in a browser. If it does not load there either, point the link at where the page lives now, or take it out."
+    }
+  ]
+}

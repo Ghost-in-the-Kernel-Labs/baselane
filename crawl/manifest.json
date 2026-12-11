@@ -1,0 +1,47 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "bd84cb62916d5121e73485b21557175d83fcdb1d",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-11T04:03:38.870Z",
+  "command": "suite-builder build https://www.baselane.com/",
+  "templates": "crawl/www.baselane.com.templates.json",
+  "crawl": "crawl/www.baselane.com.crawl.json",
+  "crawlFileSaved": "2026-12-11T04:03:34.812Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "1aef0c1744f42c56",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ]
+}
